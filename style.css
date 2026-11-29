@@ -1,0 +1,448 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root,
+[data-bs-theme="dark"] {
+    color-scheme: dark;
+    /* Bootstrap overrides */
+    --bs-body-bg: #12161c;
+    --bs-body-color: #dde2e8;
+    --bs-body-color-rgb: 221, 226, 232;
+    --bs-emphasis-color: #f0f2f5;
+    --bs-emphasis-color-rgb: 240, 242, 245;
+    --bs-secondary-color: #a4adb9;
+    --bs-border-color: #2b323c;
+    --bs-primary-rgb: 63, 114, 200;
+    --bs-secondary-rgb: 78, 89, 105;
+
+    /* Custom tokens */
+    --accent: #3f72c8;
+    --accent-hover: #4a7ed3;
+    --accent-active: #3562b0;
+    --accent-text: #8fb5f2;
+    --nav-bg: rgba(20, 24, 30, 0.88);
+    --nav-hover: rgba(255, 255, 255, 0.09);
+    --bg-overlay: rgba(14, 18, 24, 0.66);
+    --text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    --glass-bg: rgba(255, 255, 255, 0.07);
+    --glass-border: rgba(255, 255, 255, 0.14);
+    --glass-border-hover: rgba(255, 255, 255, 0.40);
+    --glass-divider: rgba(255, 255, 255, 0.16);
+    --glass-shadow: rgba(0, 0, 0, 0.35);
+    --link-glow: rgba(143, 181, 242, 0.45);
+    --input-bg: rgba(255, 255, 255, 0.06);
+    --input-bg-focus: rgba(255, 255, 255, 0.10);
+    --input-border: rgba(255, 255, 255, 0.18);
+    --placeholder: #8892a0;
+    --focus-ring: rgba(143, 181, 242, 0.35);
+}
+
+[data-bs-theme="light"] {
+    color-scheme: light;
+    /* Bootstrap overrides */
+    --bs-body-bg: #f3f5f8;
+    --bs-body-color: #222b37;
+    --bs-body-color-rgb: 34, 43, 55;
+    --bs-emphasis-color: #121826;
+    --bs-emphasis-color-rgb: 18, 24, 38;
+    --bs-secondary-color: #566274;
+    --bs-border-color: #d3d9e1;
+    --bs-primary-rgb: 43, 95, 184;
+    --bs-secondary-rgb: 88, 99, 115;
+
+    /* Custom tokens */
+    --accent: #2b5fb8;
+    --accent-hover: #234e9a;
+    --accent-active: #1d4182;
+    --accent-text: #2455a8;
+    --nav-bg: rgba(255, 255, 255, 0.90);
+    --nav-hover: rgba(18, 24, 38, 0.08);
+    --bg-overlay: rgba(243, 245, 249, 0.82);
+    --text-shadow: none;
+    --glass-bg: rgba(255, 255, 255, 0.72);
+    --glass-border: rgba(18, 24, 38, 0.12);
+    --glass-border-hover: rgba(18, 24, 38, 0.35);
+    --glass-divider: rgba(18, 24, 38, 0.14);
+    --glass-shadow: rgba(18, 24, 38, 0.10);
+    --link-glow: rgba(43, 95, 184, 0.25);
+    --input-bg: rgba(255, 255, 255, 0.85);
+    --input-bg-focus: #ffffff;
+    --input-border: rgba(18, 24, 38, 0.22);
+    --placeholder: #7a8494;
+    --focus-ring: rgba(43, 95, 184, 0.25);
+}
+
+.btn-primary {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--accent-hover);
+    --bs-btn-hover-border-color: var(--accent-hover);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--accent-active);
+    --bs-btn-active-border-color: var(--accent-active);
+    --bs-btn-focus-shadow-rgb: var(--bs-primary-rgb);
+}
+
+#themeToggle {
+    --bs-btn-color: var(--bs-body-color);
+    --bs-btn-border-color: var(--glass-border-hover);
+    --bs-btn-hover-color: var(--bs-emphasis-color);
+    --bs-btn-hover-bg: var(--nav-hover);
+    --bs-btn-hover-border-color: var(--glass-border-hover);
+    --bs-btn-active-color: var(--bs-emphasis-color);
+    --bs-btn-active-bg: var(--nav-hover);
+    --bs-btn-active-border-color: var(--glass-border-hover);
+}
+
+/* ---------- Navbar ---------- */
+.portfolio-nav {
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--bs-border-color);
+    z-index: 1030;
+}
+
+.portfolio-nav .navbar {
+    color: var(--bs-emphasis-color);
+}
+
+.portfolio-nav .navbar-nav {
+    gap: 0.30rem;
+}
+
+.portfolio-nav .nav-link,
+.portfolio-nav .nav-link.text-white {
+    color: var(--bs-body-color) !important;
+    font-size: 1rem;
+    border-radius: 5px;
+    transition: background-color 0.4s ease, color 0.4s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.portfolio-nav .nav-link:hover,
+.portfolio-nav .nav-link.text-white:hover {
+    background-color: var(--nav-hover);
+    color: var(--bs-emphasis-color);
+    border-radius: 5px;
+}
+
+.portfolio-nav .nav-link.active,
+.portfolio-nav .nav-link.text-white.active {
+    color: var(--bs-body-color) !important;
+    background-color: var(--nav-hover);
+    border-radius: 5px;
+}
+
+.portfolio-nav .nav-link:focus,
+.portfolio-nav .nav-link:active {
+    box-shadow: none;
+}
+
+.portfolio-nav .nav-link:focus-visible,
+#themeToggle:focus-visible,
+.btn:focus-visible {
+    outline: 2px solid var(--accent-text);
+    outline-offset: 2px;
+}
+
+.navbar-toggler {
+    border-color: var(--glass-border-hover);
+}
+
+[data-bs-theme="dark"] .navbar-toggler-icon {
+    filter: invert(1) brightness(0.9);
+}
+
+/* ---------- One blurred background for the whole page ---------- */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-color: var(--bs-body-bg);
+    background-image: linear-gradient(var(--bg-overlay), var(--bg-overlay)),
+                      url("background-images/html5-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(8px);
+    transform: scale(1.05);
+}
+
+/* ---------- Section divider ---------- */
+.section-divider {
+    width: 88%;
+    margin: 0 auto;
+    border: 0;
+    border-top: 1px solid var(--glass-divider);
+    opacity: 1; /* alisin ang default opacity ng Bootstrap */
+}
+
+/* ---------- Sections (one long scrolling page) ---------- */
+.page-section {
+    position: relative;
+    overflow: hidden;
+    min-height: 80vh;
+    padding: 6rem 0 3rem;
+    color: var(--bs-body-color);
+}
+
+h1 {
+    font-size: 2.0em;
+    color: var(--bs-emphasis-color);
+}
+
+.description {
+    font-size: 1.4em;
+    word-spacing: -1.8px;
+}
+
+.page-section h1,
+.page-section .description {
+    text-shadow: var(--text-shadow);
+}
+
+.text-body-secondary {
+    color: var(--bs-secondary-color) !important;
+}
+
+/* ---------- Scroll slide-in animation ---------- */
+.has-js .slide {
+    opacity: 0;
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    transition-delay: var(--d, 0s);
+}
+
+.has-js .slide-left  { transform: translateX(-80px); }
+.has-js .slide-right { transform: translateX(80px); }
+.has-js .slide-up    { transform: translateY(40px); }
+
+.has-js .slide.in-view {
+    opacity: 1;
+    transform: none;
+}
+
+/* ---------- Glass cards ---------- */
+.glass {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    color: var(--bs-body-color);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 24px var(--glass-shadow);
+}
+
+.card.glass {
+    --bs-card-bg: transparent;
+    --bs-card-color: var(--bs-body-color);
+    --bs-card-border-color: var(--glass-border);
+    --bs-card-cap-bg: transparent;
+    overflow: hidden;
+}
+
+/* ---------- About ---------- */
+.about-avatar {
+    width: 100%;
+    max-width: 160px;
+    max-height: 160px;
+    object-fit: cover;
+}
+
+/* ---------- Skills ---------- */
+.skill-card {
+    padding: 1.4rem;
+    transition: transform 0.4s ease-in-out,
+                box-shadow 0.4s ease-in-out,
+                border-color 0.4s ease-in-out;
+}
+
+/* Zoom in on hover, zoom out when the pointer leaves */
+@media (hover: hover) {
+    .skill-card:hover {
+        transform: scale(1.00);
+        box-shadow: 0 16px 32px var(--glass-shadow);
+        border-color: var(--glass-border-hover);
+    }
+}
+
+.skill-card-title {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 1.26rem;
+    font-weight: 500;
+    color: var(--bs-emphasis-color);
+    margin-bottom: 1.2rem;
+    padding-bottom: 1.2rem;
+    border-bottom: 1px solid var(--glass-divider);
+}
+
+.skill-card-title i {
+    font-size: 1.2rem;
+    color: var(--accent-text);
+    opacity: 0.9;
+}
+
+.skill-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.skill-list li {
+    margin-bottom: 0.5rem;
+}
+
+.skill-list li::before {
+    content: "\00b7\00a0";
+}
+
+.skill-badge {
+    font-weight: 500;
+    transition: transform 0.3s ease;
+}
+
+.skill-badge:hover {
+    transform: scale(1.06);
+}
+
+/* ---------- Contact ---------- */
+.info-list li {
+    transition: transform 0.6s ease;
+}
+
+.info-list li:hover {
+    transform: translateX(10px);
+}
+
+.info-list a {
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.4s ease, text-shadow 0.4s ease, color 0.4s ease;
+}
+
+.info-list a:hover {
+    transform: translateX(6px);
+    color: var(--accent-text) !important;
+    text-shadow: 0 0 8px var(--link-glow);
+}
+
+#contact form .form-label {
+    color: var(--bs-body-color);
+    transition: transform 0.4s ease;
+}
+
+#contact form .mb-3:focus-within .form-label {
+    transform: translateX(6px);
+}
+
+#contact .form-control {
+    padding: 12px 14px;
+    background-color: var(--input-bg);
+    color: var(--bs-body-color);
+    border: 1px solid var(--input-border);
+    transition: border-color 0.4s ease, box-shadow 0.4s ease, background-color 0.4s ease;
+}
+
+#contact .form-control::placeholder {
+    color: var(--placeholder);
+    opacity: 1;
+}
+
+#contact .form-control:focus {
+    background-color: var(--input-bg-focus);
+    color: var(--bs-emphasis-color);
+    border-color: var(--accent-text);
+    box-shadow: 0 0 0 0.2rem var(--focus-ring);
+}
+
+#contact textarea.form-control {
+    resize: none;
+}
+
+#contact .btn-primary {
+    transition: transform 0.4s ease, box-shadow 0.4s ease, background-color 0.4s ease;
+}
+
+#contact .btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px var(--glass-shadow);
+}
+
+#contact .btn-primary:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+#contact .btn-primary i {
+    display: inline-block;
+    transition: transform 0.6s ease;
+}
+
+#contact .btn-primary:hover i {
+    transform: translateX(4px) rotate(-15deg);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+    background-color: var(--nav-bg);
+    border-top: 1px solid var(--bs-border-color);
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 991.98px) {
+    .portfolio-nav .navbar-collapse {
+        padding-bottom: 0.5rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .page-section {
+        padding: 5.5rem 0 2.5rem;
+    }
+
+    .description {
+        font-size: 1.1em;
+        word-spacing: normal;
+    }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .has-js .slide {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .skill-card:hover,
+    .skill-badge:hover {
+        transform: none;
+    }
+
+    .skill-card,
+    .skill-badge,
+    .info-list *,
+    #contact *,
+    .portfolio-nav .nav-link {
+        transition: none !important;
+    }
+}

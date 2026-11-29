@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danrei's Portfolio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/graduation-picture-2025/danrei_gradpic_2025.jpg" type="image/jpeg">
+</head>
+<body>
+    <!-- Top Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top portfolio-nav">
+        <div class="container-fluid">
+            <span class="navbar fw-semibold">Danrei Lemuel Española</span>
+
+            <!-- Section links (smooth scroll) -->
+            <div class="collapse navbar-collapse order-lg-2" id="navMenu">
+                <ul class="navbar-nav ms-lg-3 mt-3 mt-lg-0">
+                    <li class="nav-item">
+                        <a href="#aboutme" class="nav-link text-white px-3"><i class="bi bi-person-circle me-2"></i>About Me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link text-white px-3"><i class="bi bi-lightning-charge-fill me-2"></i>Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link text-white px-3"><i class="bi bi-folder2-open me-2"></i>Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link text-white px-3"><i class="bi bi-envelope-fill me-2"></i>Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Right: Theme toggle + hamburger (mobile) -->
+            <div class="d-flex align-items-center gap-2 ms-auto order-lg-3">
+                <button type="button" id="themeToggle" class="btn btn-outline-secondary d-flex align-items-center gap-2" aria-label="Switch to light theme" title="Toggle light/dark theme">
+                    <i id="themeIcon" class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+                    <span id="themeLabel" class="d-none d-sm-inline">Dark</span>
+                </button>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+        </div>
+    </nav>
+
+    <main>
+        <!-- About me -->
+        <section id="aboutme" class="page-section">
+            <div class="container">
+                <!-- Left: Graduation picture and full name -->
+                <div class="row align-items-center">
+                    <div class="col-4 text-center slide slide-left">
+                        <img src="images/graduation-picture-2025/danrei_gradpic_2025.jpg" 
+                            alt="Graduation Picture" class="about-avatar img-fluid rounded-circle">
+                        <p class="fw-semibold mt-3 mb-0">Danrei Lemuel Española</p>
+                    </div>
+
+                    <!-- Right: About me and description -->
+                    <div class="col-8 slide slide-right">
+                        <h1>About Me</h1>
+                        <p class="description">
+                            Hi! I build web interfaces and responsive websites with HTML, CSS, JavaScript, and Bootstrap 5. 
+                            I always practice hands-on work to enhance my skills, taking online courses, seminars, learning
+                            other front-end and modern technologies such as React and Flutter. I also do vibe coding 
+                            and I also use AI tools to guide and help me.
+                        </p>
+                    </div>
+                </div>
+
+                <h2 class="h4 mt-5 slide slide-left">Quick Facts</h2>
+                <div class="row g-3">
+                    <!-- Education: from left -->
+                    <div class="col-md-6 slide slide-left">
+                        <div class="card glass h-100">
+                            <div class="card-body">
+                                <h3 class="h6 text-uppercase text-body-secondary"><i class="bi bi-mortarboard-fill me-2"></i>Education</h3>
+                                <p class="mb-0">
+                                    Bachelor of Science in Computer Science<br>
+                                    <small class="text-body-secondary">STI College San Jose del Monte &middot; Batch 2025</small>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Focus & Specialization: from right -->
+                    <div class="col-md-6 slide slide-right" style="--d:.1s">
+                        <div class="card glass h-100">
+                            <div class="card-body">
+                                <h3 class="h6 text-uppercase text-body-secondary"><i class="bi bi-palette-fill me-2"></i>Focus &amp; Specialization</h3>
+                                <p class="mb-0">Responsive Web Design</p>
+                                <p class="mb-0">UI/UX Layouts</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Languages: from left -->
+                    <div class="col-md-6 slide slide-left">
+                        <div class="card glass h-100">
+                            <div class="card-body">
+                                <h3 class="h6 text-uppercase text-body-secondary"><i class="bi bi-translate me-2"></i>Languages</h3>
+                                <p class="mb-0">Filipino, English</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Status: from right -->
+                    <div class="col-md-6 slide slide-right" style="--d:.1s">
+                        <div class="card glass h-100">
+                            <div class="card-body">
+                                <h3 class="h6 text-uppercase text-body-secondary"><i class="bi bi-briefcase-fill me-2"></i>Status</h3>
+                                <p class="mb-0">Open to entry-level web design opportunities</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- View CV: slides up -->
+                <div class="mt-4 d-flex flex-wrap gap-2 slide slide-up">
+                    <a href="#" class="btn btn-primary" target="_blank" rel="noopener">
+                        View CV
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Skills -->
+        <section id="skills" class="page-section" aria-labelledby="skills-title">
+            <div class="container">
+                <h1 id="skills-title" class="mb-4 slide slide-up">Skills</h1>
+
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 slide slide-left">
+                        <div class="skill-card glass h-100">
+                            <h2 id="technical-skills" class="skill-card-title"><i class="bi bi-code-slash" aria-hidden="true"></i>Technical Skills</h2>
+                            <ul class="skill-list" aria-labelledby="technical-skills">
+                                <li><span class="badge rounded-pill text-bg-primary skill-badge">HTML5</span></li>
+                                <li><span class="badge rounded-pill text-bg-primary skill-badge">CSS3</span></li>
+                                <li><span class="badge rounded-pill text-bg-primary skill-badge">JavaScript</span></li>
+                                <li><span class="badge rounded-pill text-bg-primary skill-badge">Bootstrap 5</span></li>
+                                <li><span class="badge rounded-pill text-bg-primary skill-badge">Responsive Design</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 slide slide-right">
+                        <div class="skill-card glass h-100">
+                            <h2 id="design-skills" class="skill-card-title"><i class="bi bi-palette" aria-hidden="true"></i>Design Skills</h2>
+                            <ul class="skill-list" aria-labelledby="design-skills">
+                                <li><span class="badge rounded-pill text-bg-secondary skill-badge">UI/UX Fundamentals</span></li>
+                                <li><span class="badge rounded-pill text-bg-secondary skill-badge">Color Theory &amp; Typography</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 slide slide-left" style="--d:.15s">
+                        <div class="skill-card glass h-100">
+                            <h2 id="tools" class="skill-card-title"><i class="bi bi-tools" aria-hidden="true"></i>Tools</h2>
+                            <ul class="skill-list" aria-labelledby="tools">
+                                <li><span class="badge rounded-pill text-bg-secondary skill-badge">VS Code</span></li>
+                                <li><span class="badge rounded-pill text-bg-secondary skill-badge">Browser DevTools</span></li>
+                                <li><span class="badge rounded-pill text-bg-secondary skill-badge">GitHub</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 slide slide-right" style="--d:.15s">
+                        <div class="skill-card glass h-100">
+                            <h2 id="soft-skills" class="skill-card-title"><i class="bi bi-people" aria-hidden="true"></i>Soft Skills</h2>
+                            <ul class="skill-list" aria-labelledby="soft-skills">
+                                <li><span class="badge rounded-pill text-bg-primary skill-badge">Time Management</span></li>
+                                <li><span class="badge rounded-pill text-bg-primary skill-badge">Communication</span></li>
+                                <li><span class="badge rounded-pill text-bg-primary skill-badge">Willingness to Learn</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Projects -->
+        <section id="projects" class="page-section">
+            <div class="container">
+                <h1 class="slide slide-up">Projects</h1>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4 mt-4">
+                    <div class="col slide slide-up">
+                        <article class="card glass h-100">
+                            <img src="project-images/To-Do-List.png" class="card-img-top" alt="To-do list preview">
+                            <div class="card-body">
+                                <h2 class="card-title h5">To-Do List</h2>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa iusto qui ullam dolor.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="https://my-todo-two-theta.vercel.app/" class="btn btn-primary btn-sm" target="_blank">View Project</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col slide slide-up" style="--d:.12s">
+                        <article class="card glass h-100">
+                            <img src="project-images/Calculator.png" class="card-img-top" alt="Calculator preview">
+                            <div class="card-body">
+                                <h2 class="card-title h5">Calculator</h2>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa iusto qui ullam dolor.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="https://my-calculator-five-livid.vercel.app" class="btn btn-primary btn-sm" target="_blank">View Project</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col slide slide-up" style="--d:.24s">
+                        <article class="card glass h-100">
+                            <img src="project-images/Digital-Clock.png" class="card-img-top" alt="Digital clock preview">
+                            <div class="card-body">
+                                <h2 class="card-title h5">Digital Clock</h2>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa iusto qui ullam dolor.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="https://my-digital-clock-blush.vercel.app" class="btn btn-primary btn-sm" target="_blank">View Project</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Contact -->
+        <section id="contact" class="page-section">
+            <div class="container">
+                <h1 class="slide slide-up">Contact</h1>
+
+                <div class="row g-5 mt-0">
+                    <div class="col-lg-5 slide slide-left">
+                        <ul class="list-unstyled d-flex flex-column gap-4 info-list">
+                            <li>
+                                <div class="fs-6 text-body-secondary"><i class="bi bi-geo-alt me-1"></i>Location</div>
+                                <div>San Jose del Monte, Bulacan, Philippines</div>
+                            </li>
+                            <li>
+                                <div class="fs-6 text-body-secondary"><i class="bi bi-telephone me-1"></i>Phone</div>
+                                <a href="tel:+639297718960" class="text-body">+639297718960</a>
+                            </li>
+                            <li>
+                                <div class="fs-6 text-body-secondary"><i class="bi bi-envelope me-1"></i>Email</div>
+                                <a href="mailto:danreilemuel19@gmail.com" class="text-body">danreilemuel19@gmail.com</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-7 slide slide-right">
+                        <form action="https://formspree.io/f/maeoldyg" method="POST">
+                            <div class="mb-3">
+                                <label for="fullname" class="form-label fw-semibold">Full Name</label>
+                                <input type="text" class="form-control" id="fullname" name="fullname" placeholder="Full Name" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="subject" class="form-label fw-semibold">
+                                    Subject <small class="text-body-secondary fw-normal">(optional)</small>
+                                </label>
+                                <input type="text" class="form-control" id="subject" name="subject" placeholder="Subject">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-semibold">Email Address</label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="Email Address" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="message" class="form-label fw-semibold">Message</label>
+                                <textarea class="form-control" id="message" name="message" rows="6" placeholder="Message" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary fw-semibold px-4">
+                                <i class="bi bi-send-fill me-2"></i>Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer text-center py-3">
+        <small class="text-body-secondary">Danrei Lemuel Española &copy; 2026</small>
+    </footer>
+
+    <!-- scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
