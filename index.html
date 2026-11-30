@@ -165,6 +165,8 @@
                                 <li><span class="badge rounded-pill text-bg-secondary skill-badge">VS Code</span></li>
                                 <li><span class="badge rounded-pill text-bg-secondary skill-badge">Browser DevTools</span></li>
                                 <li><span class="badge rounded-pill text-bg-secondary skill-badge">GitHub</span></li>
+                                <li><span class="badge rounded-pill text-bg-secondary skill-badge">ChatGPT</span></li>
+                                <li><span class="badge rounded-pill text-bg-secondary skill-badge">Claude</span></li>
                             </ul>
                         </div>
                     </div>
@@ -196,7 +198,7 @@
                             <img src="project-images/To-Do-List.png" class="card-img-top" alt="To-do list preview">
                             <div class="card-body">
                                 <h2 class="card-title h5">To-Do List</h2>
-                                <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa iusto qui ullam dolor.</p>
+                                <p class="card-text">A task management tool that helps you organize and manage your tasks easily and effectively.</p>
                             </div>
                             <div class="card-footer bg-transparent border-0 pb-3">
                                 <a href="https://my-todo-two-theta.vercel.app/" class="btn btn-primary btn-sm" target="_blank">View Project</a>
@@ -209,7 +211,7 @@
                             <img src="project-images/Calculator.png" class="card-img-top" alt="Calculator preview">
                             <div class="card-body">
                                 <h2 class="card-title h5">Calculator</h2>
-                                <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa iusto qui ullam dolor.</p>
+                                <p class="card-text">A basic calculator application that helps you perform arithmetic calculations like additions, subtractions, multiplications, and divisions.</p>
                             </div>
                             <div class="card-footer bg-transparent border-0 pb-3">
                                 <a href="https://my-calculator-five-livid.vercel.app" class="btn btn-primary btn-sm" target="_blank">View Project</a>
@@ -222,7 +224,7 @@
                             <img src="project-images/Digital-Clock.png" class="card-img-top" alt="Digital clock preview">
                             <div class="card-body">
                                 <h2 class="card-title h5">Digital Clock</h2>
-                                <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa iusto qui ullam dolor.</p>
+                                <p class="card-text">A live clock application that shows the current time in hours, minutes, and seconds format.</p>
                             </div>
                             <div class="card-footer bg-transparent border-0 pb-3">
                                 <a href="https://my-digital-clock-blush.vercel.app" class="btn btn-primary btn-sm" target="_blank">View Project</a>
@@ -297,6 +299,16 @@
     </footer>
 
     <!-- scripts -->
+    <script>
+        (function () {
+            var theme = 'dark';
+            try { theme = localStorage.getItem('portfolio-theme') || 'dark'; } catch (e) {}
+            if (theme !== 'light' && theme !== 'dark') theme = 'dark';
+            document.documentElement.setAttribute('data-bs-theme', theme);
+            document.documentElement.classList.add('has-js');
+        })();
+    </script>
+
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
     <script src="script.js"></script>

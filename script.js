@@ -85,12 +85,4 @@ document.addEventListener('DOMContentLoaded', () => {
             localStorage.setItem(STORAGE_KEY, next);
         } catch (e) { /* storage blocked: theme still works for this visit */ }
     });
-
-    (function () {
-            var theme = 'dark';
-            try { theme = localStorage.getItem('portfolio-theme') || 'dark'; } catch (e) {}
-            if (theme !== 'light' && theme !== 'dark') theme = 'dark';
-            document.documentElement.setAttribute('data-bs-theme', theme);
-            document.documentElement.classList.add('has-js');
-    })();
 });
