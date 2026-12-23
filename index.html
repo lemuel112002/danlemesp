@@ -120,7 +120,7 @@
 
                 <!-- View CV: slides up -->
                 <div class="mt-4 d-flex flex-wrap gap-2 slide slide-up">
-                    <a href="/cv/Espanola_Danrei_Lemuel_CV.pdf" class="btn btn-primary" target="_blank">
+                    <a href="/cv/Espanola_Danrei_Lemuel_Front-End-Developer_CV.pdf" class="btn btn-primary" target="_blank">
                         View CV
                     </a>
                 </div>
@@ -195,13 +195,20 @@
                 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4 mt-4">
                     <div class="col slide slide-up">
                         <article class="card glass h-100">
-                            <img src="project-images/To-Do-List.png" class="card-img-top" alt="To-do list preview">
+                            <img src="project-images/To-Do-List.png" class="card-img-top" alt="Screenshot ng To-Do List app">
                             <div class="card-body">
                                 <h2 class="card-title h5">To-Do List</h2>
+                                <p class="text-muted small mb-2">Year: <time datetime="2026">2026</time></p>
                                 <p class="card-text">A task management tool that helps you organize and manage your tasks easily and effectively.</p>
+                                <div class="d-flex flex-wrap gap-1">
+                                    <span class="badge text-bg-secondary">HTML</span>
+                                    <span class="badge text-bg-secondary">CSS</span>
+                                    <span class="badge text-bg-secondary">JavaScript</span>
+                                    <span class="badge text-bg-secondary">Bootstrap 5</span>
+                                </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 pb-3">
-                                <a href="https://my-todo-two-theta.vercel.app/" class="btn btn-primary btn-sm" target="_blank">View Project</a>
+                                <a href="https://my-todo-two-theta.vercel.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">View Project</a>
                             </div>
                         </article>
                     </div>
@@ -211,7 +218,14 @@
                             <img src="project-images/Calculator.png" class="card-img-top" alt="Calculator preview">
                             <div class="card-body">
                                 <h2 class="card-title h5">Calculator</h2>
+                                <p class="text-muted small mb-2">Year: <time datetime="2026">2026</time></p>
                                 <p class="card-text">A basic calculator application that helps you perform arithmetic calculations like additions, subtractions, multiplications, and divisions.</p>
+                                <div class="d-flex flex-wrap gap-1">
+                                    <span class="badge text-bg-secondary">HTML</span>
+                                    <span class="badge text-bg-secondary">CSS</span>
+                                    <span class="badge text-bg-secondary">JavaScript</span>
+                                    <span class="badge text-bg-secondary">Bootstrap 5</span>
+                                </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 pb-3">
                                 <a href="https://my-calculator-five-livid.vercel.app" class="btn btn-primary btn-sm" target="_blank">View Project</a>
@@ -224,7 +238,14 @@
                             <img src="project-images/Digital-Clock.png" class="card-img-top" alt="Digital clock preview">
                             <div class="card-body">
                                 <h2 class="card-title h5">Digital Clock</h2>
+                                <p class="text-muted small mb-2">Year: <time datetime="2026">2026</time></p>
                                 <p class="card-text">A live clock application that shows the current time in hours, minutes, and seconds format.</p>
+                                <div class="d-flex flex-wrap gap-1">
+                                    <span class="badge text-bg-secondary">HTML</span>
+                                    <span class="badge text-bg-secondary">CSS</span>
+                                    <span class="badge text-bg-secondary">JavaScript</span>
+                                    <span class="badge text-bg-secondary">Bootstrap 5</span>
+                                </div>
                             </div>
                             <div class="card-footer bg-transparent border-0 pb-3">
                                 <a href="https://my-digital-clock-blush.vercel.app" class="btn btn-primary btn-sm" target="_blank">View Project</a>
@@ -305,7 +326,7 @@
             try { theme = localStorage.getItem('portfolio-theme') || 'dark'; } catch (e) {}
             if (theme !== 'light' && theme !== 'dark') theme = 'dark';
             document.documentElement.setAttribute('data-bs-theme', theme);
-            document.documentElement.classList.add('has-js');
+            document.documentElement.classList.add('mytheme');
         })();
     </script>
 
